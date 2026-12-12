@@ -53,7 +53,7 @@ export const personalInfo = {
   shortName: "Yousef Assem",
   role: "Front-End Software Engineer",
   experience: "2+ Years",
-  location: "2nd district, 6th of october, Egypt",
+  location: "Shebin El-Kom, Menofia, Egypt",
   email: "usefassem97@gmail.com",
   phone: "+20-1018963011",
 
@@ -63,8 +63,8 @@ export const personalInfo = {
   heroGreeting: "Hi, I'm",
 
   aboutParagraphs: [
-    "At Miracle ERP, I built the HR, Technical Support Ticketing, and CRM systems from scratch, replacing paper-based processes with fully digital workflows and driving a 15% increase in company profit. I also delivered features across the Accounting, Stock, and Order Management modules.",
-    "Before that, at Farapi, I worked on a gold portfolio dashboard and improved backend reliability by migrating from AWS EC2 to App Runner and setting up background-job monitoring with Slack and email alerts.",
+    "I turn complex business requirements into production-ready web applications. At Miracle ERP, I took end-to-end ownership of building the HR, Technical Support Ticketing, and CRM systems from scratch, replacing paper-based processes with fully digital workflows and driving a 15% increase in company profit.",
+    "I also contributed to the Accounting, Order Management, and Stock Management modules. I build scalable frontend solutions with RESTful API integration and reusable components, delivering reliable features integrated with business workflows.",
   ],
 
   availability: "Open to new opportunities",
@@ -119,12 +119,12 @@ export const sectionMeta: Record<string, SectionMeta> = {
 export const strengths: Strength[] = [
   {
     icon: "⚡",
-    title: "Performance First",
+    title: "Performance Optimization",
     desc: "Optimized, fast-loading interfaces",
   },
   {
     icon: "🎨",
-    title: "Clean UI/UX",
+    title: "Responsive UI/UX",
     desc: "Pixel-perfect, responsive designs",
   },
   {
@@ -169,7 +169,7 @@ export const experiences: Experience[] = [
       "Together, the HR, Ticketing, and CRM systems drove a 15% increase in company profit, eliminated paper-based processes, and moved all workflows into one system with no lost information.",
       "Designed and built 20+ reusable shared components used across the entire ERP, standardizing UI/UX and reducing duplicated code across modules.",
       "Delivered features across the Accounting, Stock Management, and Order Management modules, translating complex business requirements into reliable frontend workflows.",
-      "Built 3 customer-facing websites with Next.js and integrated them with the ERP, achieving Lighthouse performance scores above 90.",
+      "Built 3 customer-facing Next.js websites (Avanti, Al-Shaikh, Felfel) integrated with the ERP, with Lighthouse performance scores above 90; all showcased in the Projects section.",
     ],
   },
 
@@ -240,8 +240,6 @@ export const skillGroups: SkillGroup[] = [
       "Docker",
       "CI/CD",
       "AWS (EC2, App Runner)",
-      "Flower",
-      "Cronitor",
     ],
   },
 
@@ -308,16 +306,6 @@ export const projects: Project[] = [
   //     "REST APIs",
   //   ],
   //   liveUrl: "https://Nile-dental-development.miracleegypt.com/",
-  //   githubUrl: undefined,
-  // },
-
-  // {
-  //   title: "Volna",
-  //   image: "/volna.png",
-  //   description:
-  //     "A modern e-commerce store focused on fashion accessories such as rings, necklaces, and other jewelry pieces, featuring a clean and responsive shopping experience.",
-  //   technologies: ["React.js", "TypeScript", "Tailwind CSS", "REST APIs"],
-  //   liveUrl: "https://www.volna-eg.com/",
   //   githubUrl: undefined,
   // },
 ];
