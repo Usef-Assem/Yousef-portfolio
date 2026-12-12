@@ -49,7 +49,7 @@ export type SectionMeta = {
 
 // ===== PERSONAL INFO =====
 export const personalInfo = {
-  name: "Yousef Assem Ahmed Elbasiony",
+  name: "Yousef Assem",
   shortName: "Yousef Assem",
   role: "Front-End Software Engineer",
   experience: "2+ Years",
@@ -58,13 +58,13 @@ export const personalInfo = {
   phone: "+20-1018963011",
 
   summary:
-    "Front-End Software Engineer with 2+ years of experience in front-end development, specializing in React.js, Next.js, and TypeScript. Experienced in building scalable interfaces, reusable components, complex business workflows, and production-ready features for enterprise applications.",
+    "Front-End Software Engineer with 2+ years building enterprise web applications using React.js, Next.js, and TypeScript.",
 
   heroGreeting: "Hi, I'm",
 
   aboutParagraphs: [
-    "I specialize in building enterprise-grade applications using React.js, Next.js, and TypeScript. With a strong foundation in modern front-end technologies, I transform complex business requirements into intuitive, performant user interfaces.",
-    "I thrive in collaborative environments where I can work closely with designers, backend engineers, and business analysts to deliver impactful products.",
+    "At Miracle ERP, I built the HR, Technical Support Ticketing, and CRM systems from scratch, replacing paper-based processes with fully digital workflows and driving a 15% increase in company profit. I also delivered features across the Accounting, Stock, and Order Management modules.",
+    "Before that, at Farapi, I worked on a gold portfolio dashboard and improved backend reliability by migrating from AWS EC2 to App Runner and setting up background-job monitoring with Slack and email alerts.",
   ],
 
   availability: "Open to new opportunities",
@@ -82,12 +82,14 @@ export const sectionMeta: Record<string, SectionMeta> = {
   about: {
     label: "About Me",
     title: "Get To Know Me",
-    subtitle: "A passionate front-end engineer focused on creating exceptional digital experiences",
+    subtitle:
+      "A passionate front-end engineer focused on creating exceptional digital experiences",
   },
   skills: {
     label: "Tech Stack",
     title: "Skills & Technologies",
-    subtitle: "The tools, frameworks, and technologies I use to bring ideas to life",
+    subtitle:
+      "The tools, frameworks, and technologies I use to bring ideas to life",
   },
   experience: {
     label: "Experience",
@@ -97,7 +99,8 @@ export const sectionMeta: Record<string, SectionMeta> = {
   projects: {
     label: "Projects",
     title: "Featured Work",
-    subtitle: "A showcase of projects that demonstrate my skills and experience",
+    subtitle:
+      "A showcase of projects that demonstrate my skills and experience",
   },
   education: {
     label: "Education",
@@ -140,7 +143,7 @@ export const strengths: Strength[] = [
 export const socialLinks: SocialLink[] = [
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/in/usef-assem",
+    href: "https://www.linkedin.com/in/usef-assem-8a2552223/",
   },
   {
     label: "GitHub",
@@ -161,13 +164,12 @@ export const experiences: Experience[] = [
       "Working on an enterprise ERP product using React.js, Next.js, and TypeScript.",
 
     achievements: [
-      "Built the HR System Module from scratch, owning feature development end-to-end and delivering scalable functionality based on evolving business requirements.",
-      "Delivered production-ready functionality for enterprise clients, including Ghataty, a leading company in the tires and batteries industry.",
-      "Developed and shipped features across the Accounting, Order Management, and Stock Management modules.",
-      "Designed and maintained reusable React.js components and shared UI patterns across multiple ERP modules.",
-      "Integrated frontend features with RESTful APIs and implemented complex business workflows.",
-      "Collaborated with Backend Developers and Business Analysts to translate business requirements into production-ready features.",
-      "Identified and resolved UI and business-logic issues to improve application stability and user experience.",
+      "Built the HR System from scratch, covering employees, attendance, leave, payroll, and performance management, and deployed it to production for enterprise clients including Ghataty.",
+      "Built the Technical Support Ticketing System and CRM System from scratch, implementing the full ticket lifecycle (creation, assignment, execution, closure, spare-parts approval) with stage-specific permissions and business rules.",
+      "Together, the HR, Ticketing, and CRM systems drove a 15% increase in company profit, eliminated paper-based processes, and moved all workflows into one system with no lost information.",
+      "Designed and built 20+ reusable shared components used across the entire ERP, standardizing UI/UX and reducing duplicated code across modules.",
+      "Delivered features across the Accounting, Stock Management, and Order Management modules, translating complex business requirements into reliable frontend workflows.",
+      "Built 3 customer-facing websites with Next.js and integrated them with the ERP, achieving Lighthouse performance scores above 90.",
     ],
   },
 
@@ -181,10 +183,10 @@ export const experiences: Experience[] = [
       "Developed responsive and reusable interfaces for client-facing products.",
 
     achievements: [
-      "Developed responsive, reusable UI components using React.js, Tailwind CSS, and Bootstrap.",
-      "Refactored existing codebases to improve performance, maintainability, and overall code quality.",
-      "Debugged and resolved front-end and backend-related issues in collaboration with senior engineers.",
-      "Gained hands-on experience with AWS environments and deployment workflows.",
+      "Worked on a gold portfolio dashboard in React.js where users log purchases (grams, date, price) and track profit/loss refreshed every 10 minutes, with a daily portfolio valuation.",
+      "Fixed recurring memory-full crashes by migrating the backend from AWS EC2 to App Runner, eliminating the downtime.",
+      "Built a background-job monitoring system with Flower and Cronitor, sending Slack and email alerts on job failures, and automated Flower's deployment in Docker through CI/CD.",
+      "Developed responsive, reusable UI components using React.js, Tailwind CSS, and Bootstrap, and refactored existing code to improve performance and maintainability.",
     ],
   },
 ];
@@ -192,13 +194,13 @@ export const experiences: Experience[] = [
 // ===== EDUCATION =====
 export const education: Education[] = [
   {
-    degree: "Bachelor's Degree in Computer Science",
+    degree: "Bachelor's degree in Computer Science",
     institution: "Egyptian E-Learning University (EELU)",
     startDate: "2021",
     endDate: "2025",
   },
   {
-    degree: "Front-End Development Diploma",
+    degree: "Front-end Development Diploma",
     institution: "Route IT Training Center",
     endDate: "2023",
   },
@@ -207,42 +209,45 @@ export const education: Education[] = [
 // ===== SKILLS =====
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Core",
+    title: "Frontend",
     skills: [
       "React.js",
       "Next.js",
       "TypeScript",
-      "JavaScript",
+      "JavaScript (ES6+)",
+      "Redux Toolkit",
       "React Query",
       "RESTful APIs",
     ],
   },
 
   {
-    title: "Styling & Markup",
-    skills: ["HTML5", "CSS3", "Tailwind CSS", "Bootstrap 5", "SASS"],
+    title: "UI & Tools",
+    skills: [
+      "Tailwind CSS",
+      "Bootstrap 5",
+      "SASS",
+      "HTML5 & CSS3",
+      "Git & GitHub",
+      "React Native",
+    ],
   },
 
   {
-    title: "Tools",
-    skills: ["Git", "GitHub", "React Native"],
+    title: "Testing & DevOps",
+    skills: [
+      "End-to-end testing (AI-assisted)",
+      "Docker",
+      "CI/CD",
+      "AWS (EC2, App Runner)",
+      "Flower",
+      "Cronitor",
+    ],
   },
 
   {
     title: "Familiar With",
-    skills: ["Vue.js", "Python", "Django", "AWS", "Docker", "Redux",
-      "Redux Toolkit",],
-  },
-
-  {
-    title: "Soft Skills",
-    skills: [
-      "Communication & Collaboration",
-      "Problem-Solving",
-      "Attention to Detail",
-      "Time Management",
-      "Adaptability",
-    ],
+    skills: ["Vue.js", "Python", "Django"],
   },
 ];
 
@@ -262,18 +267,21 @@ export const languages = [
 
 export const projects: Project[] = [
   {
-    title: "El-Salam E-Commerce",
-    image: "/logo.webp",
+    title: "Avanti",
+    image: "/Avanti.jpeg",
     description:
-      "An e-commerce platform for computers, servers, electronic accessories, and a wide range of electronics. Built to provide a smooth and responsive shopping experience with dynamic product browsing.",
-    technologies: [
-      
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "REST APIs",
-    ],
-    liveUrl: "https://electronics-development.miracleegypt.com/",
+      "A brand website for Avanti, the dairy products line of Khaled Khashaba for Industry & Trade, established in 1945. Showcases 100% natural cheeses, from soft cream cheese to flavored cheddar, with a clean and responsive design.",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "REST APIs"],
+    liveUrl: "https://avantiegypt.com/",
+    githubUrl: undefined,
+  },
+  {
+    title: "Al-Shaikh",
+    image: "/Alshaikh.webp",
+    description:
+      "A website for Al-Shaikh, a tire and car maintenance services company founded in 2009 with two branches. Presents a full range of tires and automotive supplies covering the needs of the Egyptian market, with a fast and responsive browsing experience.",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "REST APIs"],
+    liveUrl: "https://alshaikh-development1.miracleegypt.com/",
     githubUrl: undefined,
   },
 
@@ -282,13 +290,7 @@ export const projects: Project[] = [
     image: "/felfel.png",
     description:
       "An e-commerce platform specialized in automotive products, offering a wide range of tires and batteries with a responsive and user-friendly shopping experience.",
-    technologies: [
-    
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "REST APIs",
-    ],
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "REST APIs"],
     liveUrl: "https://felfel-development.miracleegypt.com/",
     githubUrl: undefined,
   },
@@ -309,23 +311,16 @@ export const projects: Project[] = [
   //   githubUrl: undefined,
   // },
 
-  {
-    title: "Volna",
-    image: "/volna.png",
-    description:
-      "A modern e-commerce store focused on fashion accessories such as rings, necklaces, and other jewelry pieces, featuring a clean and responsive shopping experience.",
-    technologies: [
-      "React.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "REST APIs",
-    ],
-    liveUrl: "https://www.volna-eg.com/",
-    githubUrl: undefined,
-  },
+  // {
+  //   title: "Volna",
+  //   image: "/volna.png",
+  //   description:
+  //     "A modern e-commerce store focused on fashion accessories such as rings, necklaces, and other jewelry pieces, featuring a clean and responsive shopping experience.",
+  //   technologies: ["React.js", "TypeScript", "Tailwind CSS", "REST APIs"],
+  //   liveUrl: "https://www.volna-eg.com/",
+  //   githubUrl: undefined,
+  // },
 ];
-
-
 
 // ===== NAVIGATION =====
 export const navLinks = [
